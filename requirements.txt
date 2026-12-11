@@ -1,0 +1,4 @@
+gradio
+numpy
+noisereduce
+soundfile
